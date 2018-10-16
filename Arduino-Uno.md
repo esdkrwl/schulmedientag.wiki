@@ -5,6 +5,7 @@
 
 # Infomaterial
 * [https://www.arduino.cc/en/Guide/ArduinoUno](https://www.arduino.cc/en/Guide/ArduinoUno)
+* [https://learn.sparkfun.com/tutorials/what-is-an-arduino/all](https://learn.sparkfun.com/tutorials/what-is-an-arduino/all)
 * [https://funduino.de/arduino-lehrmittel-fuer-schulen](https://funduino.de/arduino-lehrmittel-fuer-schulen)
 * [https://www.instructables.com/technology/arduino/](https://www.instructables.com/technology/arduino/)
 
