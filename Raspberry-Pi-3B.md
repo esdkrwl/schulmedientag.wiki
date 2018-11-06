@@ -1,4 +1,4 @@
-![test](https://cs.uol.de/s/eT2HAAQngsFPDNM)
+![test](https://cs.uol.de/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=623&a=true&file=raspberry_pi.png&t=eT2HAAQngsFPDNM&scalingup=0)
 
 # Programmierbar über:
 * Scratch (vorinstalliert)
