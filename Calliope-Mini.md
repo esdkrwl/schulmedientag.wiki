@@ -1,3 +1,5 @@
+![](https://cs.uol.de/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=623&a=true&file=calliope.png&t=SEmEP4XFJtfzN3w&scalingup=0)
+
 # Programmierbar über:
 * [Mini Edit](https://miniedit.calliope.cc/)
 * [Make Code Editor](https://makecode.calliope.cc/)
