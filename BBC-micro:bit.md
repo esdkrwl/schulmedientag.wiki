@@ -1,3 +1,5 @@
+![](https://cs.uol.de/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=623&a=true&file=microbit.png&t=QL7R3s6T8Go5Nzo&scalingup=0)
+
 # Programmierbar über:
 * [Make Code Editor](https://makecode.microbit.org/#)
 * [NEPO Editor](https://lab.open-roberta.org/)
