@@ -2,7 +2,7 @@
 
 # Programmierbar über:
 * [Arduino Web-Editor ](https://create.arduino.cc/editor)
-* [Arduino IDE](https://www.arduino.cc/en/Main/Software) [Blink-Beispiel](https://cs.uol.de/s/fxCX8sR4jGqC5f8)
+* [Arduino IDE](https://www.arduino.cc/en/Main/Software) ([Blink-Beispiel](https://cs.uol.de/s/fxCX8sR4jGqC5f8))
 * [mBlock 3 for PC](http://www.mblock.cc/mblock-5-software/)
 
 # Infomaterial
