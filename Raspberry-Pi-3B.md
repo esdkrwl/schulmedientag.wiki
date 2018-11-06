@@ -1,3 +1,5 @@
+![](https://cs.uol.de/s/eT2HAAQngsFPDNM)
+
 # Programmierbar über:
 * Scratch (vorinstalliert)
 * Python (vorinstalliert)
