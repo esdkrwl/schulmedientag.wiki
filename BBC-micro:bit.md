@@ -1,9 +1,9 @@
 ![](https://cs.uol.de/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=623&a=true&file=microbit.png&t=QL7R3s6T8Go5Nzo&scalingup=0)
 
 # Programmierbar über:
-* [Make Code Editor](https://makecode.microbit.org/#)
+* [Make Code Editor](https://makecode.microbit.org/#) ([Blink-Beispiel](https://cs.uol.de/s/6adjwiCsytHQQc3))
 * [NEPO Editor](https://lab.open-roberta.org/)
-* [Python Editor](https://python.microbit.org/v/1.1)
+* [Python Editor](https://python.microbit.org/v/1.1) ([Blink-Beispiel](https://cs.uol.de/s/6r4spJEL5qiw4RJ))
 
 # Infomaterial
 * [http://microbit.org/de/guide/](http://microbit.org/de/guide/)
